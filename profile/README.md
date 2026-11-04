@@ -13,7 +13,7 @@
   &nbsp;·&nbsp;
   <a href="https://apps.apple.com/us/developer/outis-tech-llc/id1561488282">App Store</a>
   &nbsp;·&nbsp;
-  <a href="https://play.google.com/store/apps/developer?id=Outis+Tech">Google Play</a>
+  <a href="https://play.google.com/store/apps/developer?id=Outis+Tech+LLC">Google Play</a>
   &nbsp;·&nbsp;
   <a href="mailto:info@outistech.com">info@outistech.com</a>
 </p>
