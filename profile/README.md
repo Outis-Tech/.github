@@ -31,12 +31,19 @@ Outis Tech is a software development studio founded in 2020. We design, build an
 
 ### Published apps
 
+<a href="https://stereogram.outistech.com">
+  <img src="assets/stereogram-screens.webp" alt="Stereogram app screens: home, a level, a solved chapter and the chapter path" width="100%">
+</a>
+
+**[Stereogram](https://stereogram.outistech.com)** hides a 3D shape in a flat pattern: relax your eyes and it rises out. Every level is drawn by our own stereogram generator, new chapters arrive from our content servers without an app update, and the Studio turns a word or a photo into a stereogram on the phone. Flutter app, generator, eye training and website, all built in-house, in 20 languages.
+
 <table>
   <tr>
     <td align="center" width="200">
-      <img src="assets/stereogram-game.png" alt="Stereogram Game: Magic Eye" width="88"><br>
-      <b>Stereogram Game: Magic Eye</b><br>
-      <a href="https://apps.apple.com/us/app/stereogram-game-magic-eye/id1584520187">App Store</a> ·
+      <a href="https://stereogram.outistech.com"><img src="assets/stereogram.png" alt="Stereogram" width="88"></a><br>
+      <b>Stereogram: Hidden 3D Pictures</b><br>
+      <a href="https://stereogram.outistech.com">Website</a> ·
+      <a href="https://apps.apple.com/app/id1584520187">App Store</a> ·
       <a href="https://play.google.com/store/apps/details?id=com.outistech.stereogram_game">Google Play</a>
     </td>
     <td align="center" width="200">
