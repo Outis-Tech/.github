@@ -31,6 +31,12 @@ Outis Tech is a software development studio founded in 2020. We design, build an
 
 ### Published apps
 
+<a href="https://saykogames.com">
+  <img src="assets/sayko-screens.webp" alt="Sayko! app screens: the game list, a multiplayer lobby, a secret word card and a bluffing round" width="100%">
+</a>
+
+**[Sayko!](https://saykogames.com)** puts 15 party games in one app: bluffing, word, guessing and hidden-role games for 2 to 16 players. Pass one phone around the table, or let everyone join a shared real-time room from their own phone. Flutter app, .NET multiplayer backend, content in 16 languages, in-app purchases and a game in which AI generates each round and judges the winner, all built in-house.
+
 <a href="https://stereogram.outistech.com">
   <img src="assets/stereogram-screens.webp" alt="Stereogram app screens: home, a level, a solved chapter and the chapter path" width="100%">
 </a>
@@ -39,6 +45,13 @@ Outis Tech is a software development studio founded in 2020. We design, build an
 
 <table>
   <tr>
+    <td align="center" width="200">
+      <a href="https://saykogames.com"><img src="assets/sayko.png" alt="Sayko!" width="88"></a><br>
+      <b>Sayko! Party Games</b><br>
+      <a href="https://saykogames.com">Website</a> ·
+      <a href="https://apps.apple.com/app/id1561549888">App Store</a> ·
+      <a href="https://play.google.com/store/apps/details?id=com.outistech.sayko">Google Play</a>
+    </td>
     <td align="center" width="200">
       <a href="https://stereogram.outistech.com"><img src="assets/stereogram.png" alt="Stereogram" width="88"></a><br>
       <b>Stereogram: Hidden 3D Pictures</b><br>
